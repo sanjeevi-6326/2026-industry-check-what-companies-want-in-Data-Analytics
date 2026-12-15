@@ -1,0 +1,16 @@
+🔎 What do Data Analytics jobs in India want? (December 2026)
+
+I looked at 5 recent job posts:
+🔹 SQL: 5 of 5
+🔹 Excel: 4 of 5
+🔹 Python or PySpark: 3 of 5
+🔹 Most ask for at least 1 year of experience
+
+I also tried DuckDB: SQL directly on a CSV file.
+
+Next for me: stronger SQL, Excel pivot tables and Tableau.
+
+GitHub: [your repo link]
+
+@Training Trains
+#DataAnalytics #SQL #DuckDB #Freshers #BTech #AIandDS

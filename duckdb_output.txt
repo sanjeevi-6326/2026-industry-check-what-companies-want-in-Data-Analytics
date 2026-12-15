@@ -1,0 +1,7 @@
+       hotel  bookings  cancelled_pct
+  City Hotel     79330           41.7
+Resort Hotel     40060           27.8
+
+DuckDB: 0.27 s
+pandas: 0.31 s
+Same answers: yes
